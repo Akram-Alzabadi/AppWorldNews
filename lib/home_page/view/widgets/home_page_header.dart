@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:world_news/core/shared_widgets/custom_text.dart';
 import 'package:world_news/core/thems/colors.dart';
 
@@ -20,8 +21,10 @@ class HomePageHeader extends StatelessWidget {
               textAlign: null,
             ),
             IconButton(
-              onPressed: () {},
-              icon: Icon(Icons.notifications_outlined, size: 25),
+              onPressed: () {
+                Get.toNamed("/notificationsPage");
+              },
+              icon: Icon(Icons.notifications_outlined, size: 28),
             ),
           ],
         ),

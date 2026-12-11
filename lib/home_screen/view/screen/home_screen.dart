@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:world_news/core/thems/colors.dart';
 import 'package:world_news/home_page/view/screen/home_page.dart';
-import 'package:world_news/notifications/view/screen/notifications_page.dart';
+import 'package:world_news/search_page/view/screen/search_page.dart';
 import 'package:world_news/settings/view/screen/setting_page.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -13,7 +13,7 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   int Curren_tIndex = 1;
-  List WidgetList = [NotificationsPage(), HomePage(), SettingPage()];
+  List WidgetList = [SearchPage(), HomePage(), SettingPage()];
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -32,15 +32,9 @@ class _HomeScreenState extends State<HomeScreen> {
 
         currentIndex: Curren_tIndex,
         items: [
-          BottomNavigationBarItem(
-            icon: Icon(Icons.notifications_outlined),
-            label: 'Notifications',
-          ),
+          BottomNavigationBarItem(icon: Icon(Icons.search), label: 'Search'),
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home Page'),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.settings),
-            label: 'Settings',
-          ),
+          BottomNavigationBarItem( icon: Icon(Icons.settings), label: 'Settings',),
         ],
       ),
     );
