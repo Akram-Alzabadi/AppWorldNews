@@ -101,8 +101,6 @@ flutter run
 get
 http
 shared_preferences
-introduction_screen
-smart_onboarding
 dots_indicator
 cupertino_icons
 ```
