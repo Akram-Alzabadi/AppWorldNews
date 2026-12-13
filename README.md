@@ -23,6 +23,17 @@
 يوفر التطبيق أساسًا مناسبًا للتطوير، مع صفحات للصفحة الرئيسية وتفاصيل الأخبار والبحث والإشعارات والإعدادات.
 </p>
 
+<h2 dir="rtl" align="right">📸 لقطات من التطبيق</h2>
+
+<p align="center">
+  <img src="assets/screenshots/splash.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_1.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_2.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_3.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_4.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_5.jpg" width="140" />
+</p>
+
 <h2 dir="rtl" align="right">🚀 المميزات</h2>
 
 <ul dir="rtl" align="right">
