@@ -22,11 +22,13 @@ class MyApp extends StatelessWidget {
     SizeConfig().init(context);
 
     return GetMaterialApp(
-      home: Http(),
+      home: SplashScreen(),
       debugShowCheckedModeBanner: false,
 
-      theme: ThemeData(fontFamily: 'TimesNewRoman',scaffoldBackgroundColor: AppColor.SocondColor
-),
+      theme: ThemeData(
+        fontFamily: 'TimesNewRoman',
+        scaffoldBackgroundColor: AppColor.SocondColor,
+      ),
       getPages: [
         GetPage(name: "/splashScreen", page: () => SplashScreen()),
         GetPage(name: "/onBoardingView", page: () => OnBoardingView()),
