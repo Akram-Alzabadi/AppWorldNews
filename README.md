@@ -27,11 +27,11 @@
 
 <p align="center">
   <img src="assets/screenshots/splash.jpg" width="140" />
-  <img src="assets/screenshots/onboarding_1.jpg" width="140" />
-  <img src="assets/screenshots/onboarding_2.jpg" width="140" />
-  <img src="assets/screenshots/onboarding_3.jpg" width="140" />
-  <img src="assets/screenshots/onboarding_4.jpg" width="140" />
-  <img src="assets/screenshots/onboarding_5.jpg" width="140" />
+  <img src="assets/screenshots/onboarding_1.jpg" width="150" />
+  <img src="assets/screenshots/onboarding_2.jpg" width="150" />
+  <img src="assets/screenshots/onboarding_3.jpg" width="150" />
+  <img src="assets/screenshots/onboarding_4.jpg" width="150" />
+  <img src="assets/screenshots/onboarding_5.jpg" width="150" />
 </p>
 
 <h2 dir="rtl" align="right">🚀 المميزات</h2>
