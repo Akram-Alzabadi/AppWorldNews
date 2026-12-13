@@ -49,7 +49,7 @@
 
 <div dir="ltr" align="center">
 
-<code>Flutter</code> · <code>Dart</code> · <code>GetX</code> · <code>HTTP</code> · <code>Shared Preferences</code> · <code>Introduction Screen</code> · <code>Smart Onboarding</code> · <code>Dots Indicator</code>
+<code>Flutter</code> · <code>Dart</code> · <code>GetX</code> · <code>HTTP</code> · <code>Shared Preferences</code> · <code>Dots Indicator</code>
 
 </div>
 
