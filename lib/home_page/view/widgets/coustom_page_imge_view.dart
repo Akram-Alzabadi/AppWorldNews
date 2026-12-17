@@ -1,4 +1,6 @@
 import 'package:flutter/cupertino.dart';
+import 'package:world_news/core/utils/size_config.dart';
+import 'package:world_news/home_page/view/widgets/custom_show_description.dart';
 import 'package:world_news/home_page/view/widgets/custom_show_imag.dart';
 
 class CoustomPageImgeView extends StatelessWidget {
@@ -19,6 +21,7 @@ class CoustomPageImgeView extends StatelessWidget {
             padding: EdgeInsets.only(left: 0, right: 5, top: 0, bottom: 0),
             child: CustomShowImag(imgUrl: "assets/images/imag4.png"),
           ),
+          
           Padding(
             padding: EdgeInsets.only(left: 0, right: 5, top: 0, bottom: 0),
             child: CustomShowImag(imgUrl: "assets/images/imag3.png"),

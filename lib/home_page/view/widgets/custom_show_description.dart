@@ -15,6 +15,7 @@ class CustomShowDescription extends StatelessWidget {
             textColor: Colors.black,
             text:
                 "Monetary policy in India faces the prospect of a more hawkish shift in December...",
+
             size: 19,
             weight: FontWeight.bold,
             textAlign: TextAlign.start,

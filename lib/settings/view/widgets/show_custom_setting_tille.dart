@@ -115,120 +115,88 @@ class ShowCustomSettingTilleAccount extends StatefulWidget {
 
 class _ShowCustomSettingTilleAccountState
     extends State<ShowCustomSettingTilleAccount> {
-  bool SwitchStatus = false;
+  bool LoginWhithFaceID = false;
   @override
   Widget build(BuildContext context) {
     return Column(
       children: [
         CustomSettingTille(
           isDiveder: true,
-          icon: Icons.password_outlined,
-          title: 'Notifications and Sounds',
+          icon: Icons.lock_outline_rounded,
+          title: 'Password',
+          trailing: Directionality(
+            textDirection: TextDirection.rtl,
+            child: IconButton(
+              onPressed: () {},
+              icon: Icon(Icons.arrow_back_rounded),
+            ),
+          ),
+        ),
+
+        CustomSettingTille(
+          isDiveder: true,
+          icon: Icons.fingerprint,
+          title: 'Login With finger ID',
           trailing: Switch(
             activeThumbColor: AppColor.PrimaryColor,
             activeTrackColor: AppColor.PrimaryColor_2,
             inactiveThumbColor: Colors.black,
             inactiveTrackColor: AppColor.greeColor,
-            value: SwitchStatus,
+            value: LoginWhithFaceID,
             onChanged: (val) {
               setState(() {
-                SwitchStatus = val;
+                LoginWhithFaceID = val;
               });
             },
           ),
         ),
+        //3
         CustomSettingTille(
           isDiveder: true,
-          icon: Icons.language_sharp,
-          title: 'Language',
+          icon: Icons.support_agent_rounded,
+          title: 'Support',
           trailing: Directionality(
             textDirection: TextDirection.rtl,
-            child: TextButton.icon(
+            child: IconButton(
               onPressed: () {},
-              icon: Icon(Icons.arrow_back, color: Colors.black),
-              label: CustomText(
-                textColor: Colors.black,
-                text: "English",
-                size: null,
-                textAlign: null,
-                fontfamily: null,
-              ),
+              icon: Icon(Icons.arrow_back_rounded),
+            ),
+          ),
+        ),
+        //4
+        CustomSettingTille(
+          isDiveder: true,
+          icon: Icons.cleaning_services_rounded,
+          title: 'Clear Cache',
+          trailing: Directionality(
+            textDirection: TextDirection.rtl,
+            child: IconButton(
+              onPressed: () {},
+              icon: Icon(Icons.arrow_back_rounded),
             ),
           ),
         ),
         CustomSettingTille(
           isDiveder: true,
-          icon: Icons.color_lens_outlined,
-          title: 'Theme',
+          icon: Icons.privacy_tip_outlined,
+          title: 'Terms and Privacy Policy',
           trailing: Directionality(
             textDirection: TextDirection.rtl,
-            child: TextButton.icon(
+            child: IconButton(
               onPressed: () {},
-              icon: Icon(Icons.arrow_back, color: Colors.black),
-              label: CustomText(
-                textColor: Colors.black,
-                text: "Light",
-                size: null,
-                textAlign: null,
-                fontfamily: null,
-              ),
-            ),
-          ),
-        ),
-        CustomSettingTille(
-          isDiveder: true,
-          icon: Icons.color_lens_outlined,
-          title: 'Theme',
-          trailing: Directionality(
-            textDirection: TextDirection.rtl,
-            child: TextButton.icon(
-              onPressed: () {},
-              icon: Icon(Icons.arrow_back, color: Colors.black),
-              label: CustomText(
-                textColor: Colors.black,
-                text: "Light",
-                size: null,
-                textAlign: null,
-                fontfamily: null,
-              ),
-            ),
-          ),
-        ),
-        CustomSettingTille(
-          isDiveder: true,
-          icon: Icons.color_lens_outlined,
-          title: 'Theme',
-          trailing: Directionality(
-            textDirection: TextDirection.rtl,
-            child: TextButton.icon(
-              onPressed: () {},
-              icon: Icon(Icons.arrow_back, color: Colors.black),
-              label: CustomText(
-                textColor: Colors.black,
-                text: "Light",
-                size: null,
-                textAlign: null,
-                fontfamily: null,
-              ),
+              icon: Icon(Icons.arrow_back_rounded),
             ),
           ),
         ),
         CustomSettingTille(
           isDiveder: false,
-          icon: Icons.color_lens_outlined,
-          title: 'Theme',
+          icon: Icons.logout_outlined,
+          title: 'Logout',
           trailing: Directionality(
             textDirection: TextDirection.rtl,
-            child: TextButton.icon(
+            child: IconButton(
               onPressed: () {},
-              icon: Icon(Icons.arrow_back, color: Colors.black),
-              label: CustomText(
-                textColor: Colors.black,
-                text: "Light",
-                size: null,
-                textAlign: null,
-                fontfamily: null,
-              ),
+              icon: Icon(Icons.arrow_back_rounded),
             ),
           ),
         ),

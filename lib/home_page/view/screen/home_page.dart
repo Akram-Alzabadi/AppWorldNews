@@ -46,6 +46,7 @@ class _HomePageState extends State<HomePage> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
+
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 10.0, vertical: 10),
           child: Column(
@@ -53,8 +54,8 @@ class _HomePageState extends State<HomePage> {
               HomePageHeader(),
               SizedBox(height: SizeConfig.defaultSize! * 0.5),
               CoustomPageImgeView(pageController: pageController),
-              SizedBox(height: SizeConfig.defaultSize! * 0.5),
-              CustomShowDescription(),
+              SizedBox(height: SizeConfig.defaultSize! *0.5 ),
+               CustomShowDescription(),
               SizedBox(height: SizeConfig.defaultSize! * 0.5),
               Expanded(
                 child: ListView.separated(

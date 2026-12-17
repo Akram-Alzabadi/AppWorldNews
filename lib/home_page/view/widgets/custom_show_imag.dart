@@ -9,12 +9,16 @@ class CustomShowImag extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
+      height: 230,
       width: double.infinity,
       decoration: BoxDecoration(
         border: Border.all(color: AppColor.greeColor),
         color: Colors.grey.shade300,
         borderRadius: BorderRadius.circular(14),
-        image: DecorationImage(image: AssetImage(imgUrl), fit: fit ?? BoxFit.fill),
+        image: DecorationImage(
+          image: AssetImage(imgUrl),
+          fit: fit ?? BoxFit.fill,
+        ),
       ),
     );
   }

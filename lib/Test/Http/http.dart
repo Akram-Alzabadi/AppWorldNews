@@ -71,11 +71,7 @@ class _HttpState extends State<Http> {
                     ),
                   ],
                 ),
-                // Card(
-                //   child: ListTile(
-                //     title: Text(data[index]['name']),
-                //     subtitle: Text(data[index]['email']),
-                //   ),
+                
               ),
             ),
           ],
