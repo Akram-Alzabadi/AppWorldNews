@@ -1,6 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:world_news/core/utils/size_config.dart';
-import 'package:world_news/home_page/view/widgets/custom_show_description.dart';
+
 import 'package:world_news/home_page/view/widgets/custom_show_imag.dart';
 
 class CoustomPageImgeView extends StatelessWidget {

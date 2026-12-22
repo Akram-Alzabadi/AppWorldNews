@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:world_news/Test/Http/http.dart';
 import 'package:world_news/core/thems/colors.dart';
 import 'package:world_news/core/utils/size_config.dart';
 import 'package:world_news/home_page/view/screen/home_page.dart';

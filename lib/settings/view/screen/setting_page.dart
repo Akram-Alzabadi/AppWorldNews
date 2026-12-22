@@ -28,7 +28,7 @@ class _SettingPageState extends State<SettingPage> {
               SizedBox(height: SizeConfig.defaultSize! * 1),
 
               CustomShowSettingDescription(),
-              SizedBox(height: SizeConfig.defaultSize! * 1),
+              SizedBox(height: SizeConfig.defaultSize! * 1.5),
               Divider(color: AppColor.greeColor, height: 0.5),
 
               Expanded(
@@ -47,12 +47,15 @@ class _SettingPageState extends State<SettingPage> {
                           fontfamily: null,
                         ),
                         Container(
+                          
                           decoration: BoxDecoration(
                             color: AppColor.whiteColor,
                             borderRadius: BorderRadius.circular(20),
                             border: Border.all(color: AppColor.greeColor),
                           ),
-                          child: Column(children: [ShowCustomSettingTille()]),
+
+                          child: Column(
+                            children: [ShowCustomSettingTille()]),
                         ),
 
                         SizedBox(height: SizeConfig.defaultSize! * 1),

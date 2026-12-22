@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart' show Get;
 import 'package:world_news/core/shared_widgets/custom_text.dart';
 import 'package:world_news/core/thems/colors.dart';
+import 'package:world_news/core/utils/size_config.dart';
+import 'package:world_news/settings/view/widgets/Setting_bottomSheet.dart';
 import 'package:world_news/settings/view/widgets/custom_setting_tille.dart';
 
 class ShowCustomSettingTille extends StatefulWidget {
@@ -14,6 +15,7 @@ class ShowCustomSettingTille extends StatefulWidget {
 
 class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
   bool SwitchStatus = false;
+  String groupValue = "Language";
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -42,8 +44,24 @@ class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
           trailing: Directionality(
             textDirection: TextDirection.rtl,
             child: TextButton.icon(
-              onPressed: () {},
-              icon: Icon(Icons.arrow_back, color: Colors.black),
+              onPressed: () {
+                Get.bottomSheet(
+                  Container(
+                    padding: EdgeInsets.all(10),
+
+                    decoration: BoxDecoration(
+                      color: AppColor.SocondColor,
+                      borderRadius: BorderRadius.vertical(
+                        top: Radius.circular(20),
+                      ),
+                      border: Border.all(color: AppColor.greeColor, width: 0.5),
+                    ),
+                    width: double.infinity,
+                    height: SizeConfig.defaultSize! * 17,
+                    child: SettingBottomsheetLanguage(),
+                  ),
+                );
+              },
               label: CustomText(
                 textColor: Colors.black,
                 text: "English",
@@ -54,6 +72,7 @@ class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
             ),
           ),
         ),
+        //Themes
         CustomSettingTille(
           isDiveder: false,
           icon: Icons.color_lens_outlined,
@@ -64,32 +83,21 @@ class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
               onPressed: () {
                 Get.bottomSheet(
                   Container(
-                    width: double.infinity,
-                    height: 200,
-                    color: Colors.white,
-                    child: Column(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        TextButton(
-                          onPressed: () {
-                            Get.changeThemeMode(ThemeMode.light);
-                            Get.back();
-                          },
-                          child: Text("Light Theme"),
-                        ),
-                        TextButton(
-                          onPressed: () {
-                            Get.changeThemeMode(ThemeMode.dark);
-                            Get.back();
-                          },
-                          child: Text("Dark Theme"),
-                        ),
-                      ],
+                    padding: EdgeInsets.all(10),
+
+                    decoration: BoxDecoration(
+                      color: AppColor.SocondColor,
+                      borderRadius: BorderRadius.vertical(
+                        top: Radius.circular(20),
+                      ),
+                      border: Border.all(color: AppColor.greeColor, width: 0.5),
                     ),
+                    width: double.infinity,
+                    height: SizeConfig.defaultSize! * 17,
+                    child: SettingBottomsheetTheme(),
                   ),
                 );
               },
-              icon: Icon(Icons.arrow_back, color: Colors.black),
               label: CustomText(
                 textColor: Colors.black,
                 text: "Light",
