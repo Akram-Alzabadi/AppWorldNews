@@ -10,7 +10,8 @@ class CustomSettingTille extends StatefulWidget {
     super.key,
     required this.icon,
     required this.title,
-    required this.trailing, required this.isDiveder,
+    required this.trailing,
+    required this.isDiveder,
   });
 
   @override
@@ -27,8 +28,7 @@ class _CustomSettingTilleState extends State<CustomSettingTille> {
           title: Text(widget.title),
           trailing: widget.trailing,
         ),
-       widget.isDiveder ? Divider(height: 0
-       ):SizedBox()
+        widget.isDiveder ? Divider(height: 0) : SizedBox(),
       ],
     );
   }

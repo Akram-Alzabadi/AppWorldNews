@@ -18,8 +18,7 @@ class HomeScreenHeader extends StatelessWidget {
               size: 22,
               fontfamily: null,
               textAlign: null,
-            ),
-           
+            ),      
           ],
         ),
         Divider(color: Colors.grey.shade300, thickness: 2),

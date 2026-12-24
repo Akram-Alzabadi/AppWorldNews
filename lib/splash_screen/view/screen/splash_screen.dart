@@ -12,7 +12,7 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen> {
   @override
- void initState() {
+  void initState() {
     Future.delayed(Duration(seconds: 2), () async {
       final SharedPreferences prefs = await SharedPreferences.getInstance();
       bool isSeen = prefs.getBool('isSeen') ?? false;
@@ -24,7 +24,7 @@ class _SplashScreenState extends State<SplashScreen> {
     });
     super.initState();
   }
-  
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -63,6 +63,4 @@ class _SplashScreenState extends State<SplashScreen> {
   //   });
   //       super.initState();
   // }
-
-  
 }

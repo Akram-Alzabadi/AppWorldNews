@@ -16,6 +16,7 @@ class ShowCustomSettingTille extends StatefulWidget {
 class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
   bool SwitchStatus = false;
   String groupValue = "Language";
+
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -48,7 +49,6 @@ class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
                 Get.bottomSheet(
                   Container(
                     padding: EdgeInsets.all(10),
-
                     decoration: BoxDecoration(
                       color: AppColor.SocondColor,
                       borderRadius: BorderRadius.vertical(
@@ -84,7 +84,6 @@ class _ShowCustomSettingTilleState extends State<ShowCustomSettingTille> {
                 Get.bottomSheet(
                   Container(
                     padding: EdgeInsets.all(10),
-
                     decoration: BoxDecoration(
                       color: AppColor.SocondColor,
                       borderRadius: BorderRadius.vertical(
@@ -124,6 +123,7 @@ class ShowCustomSettingTilleAccount extends StatefulWidget {
 class _ShowCustomSettingTilleAccountState
     extends State<ShowCustomSettingTilleAccount> {
   bool LoginWhithFaceID = false;
+
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -140,7 +140,6 @@ class _ShowCustomSettingTilleAccountState
             ),
           ),
         ),
-
         CustomSettingTille(
           isDiveder: true,
           icon: Icons.fingerprint,

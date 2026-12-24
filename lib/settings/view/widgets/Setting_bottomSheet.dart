@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart' show Get;
 import 'package:world_news/core/thems/colors.dart';
-import 'package:world_news/core/utils/size_config.dart';
 
 class SettingBottomsheetLanguage extends StatefulWidget {
   SettingBottomsheetLanguage({Key? key}) : super(key: key);

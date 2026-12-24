@@ -1,11 +1,6 @@
 import 'package:flutter/material.dart';
 
-class CustomSettingTile extends StatefulWidget { 
-  final IconData icon;
-  final String title;
-  final Widget trealing;
-  final bool isDivder;
-
+class CustomSettingTile extends StatefulWidget {
   const CustomSettingTile({
     super.key,
     required this.icon,
@@ -13,6 +8,11 @@ class CustomSettingTile extends StatefulWidget {
     required this.trealing,
     required this.isDivder,
   });
+
+  final IconData icon;
+  final bool isDivder;
+  final String title;
+  final Widget trealing;
 
   @override
   State<CustomSettingTile> createState() => _CustomSettingTileState();
